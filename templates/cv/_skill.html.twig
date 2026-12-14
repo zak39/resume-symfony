@@ -8,7 +8,7 @@
 
 <div class="my-6 sm:ml-0">
   <h1 id="skills" class="text-3xl font-bold sm:text-4xl mb-16">Skills</h1>
-  <div class="flex flex-column sm:flex-row flex-wrap gap-12 justify-center">
+  <div class="flex flex-col sm:flex-row flex-wrap gap-12 justify-center">
     {% for skill in cv.skills %}
       <img class="size-28" src={{ asset(skill.img) }} alt={{ skill.name }}>
     {% endfor %}
