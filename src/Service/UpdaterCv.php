@@ -152,7 +152,7 @@ class UpdaterCv {
                         'bootstrap',
                     ],
                     'url_repo' => 'https://github.com/zak39/biblios',
-                    'url_demo' => 'https://biblios.zakode.dev',
+                    'url_demo' => 'https://biblios.demo.zakode.dev',
                 ],
                 [
                     'name' => 'Address book sf',
@@ -163,7 +163,7 @@ class UpdaterCv {
                         'bootstrap',
                     ],
                     'url_repo' => 'https://github.com/zak39/address-book-sf',
-                    'url_demo' => 'https://address-book.zakode.dev',
+                    'url_demo' => 'https://address-book.demo.zakode.dev',
                 ],
                 [
                     'name' => 'Dark force sf',
@@ -174,7 +174,7 @@ class UpdaterCv {
                         'PicoCSS',
                     ],
                     'url_repo' => 'https://github.com/zak39/dark-force-sf',
-                    'url_demo' => 'https://dark-force.zakode.dev',
+                    'url_demo' => 'https://dark-force.demo.zakode.dev',
                 ],
                 [
                     'name' => 'Job board sf',
@@ -185,7 +185,7 @@ class UpdaterCv {
                         'tailwind',
                     ],
                     'url_repo' => 'https://github.com/zak39/job-board-sf/',
-                    'url_demo' => 'https://job-board.zakode.dev',
+                    'url_demo' => 'https://job-board.demo.zakode.dev',
                 ],
                 [
                     'name' => 'Photo galery',
@@ -196,7 +196,7 @@ class UpdaterCv {
                         'bootstrap',
                     ],
                     'url_repo' => 'https://github.com/zak39/photo-galery',
-                    'url_demo' => 'https://photo-gallery.zakode.dev',
+                    'url_demo' => 'https://photo-gallery.demo.zakode.dev',
                 ],
                 [
                     'name' => 'Resume Symfony',
@@ -218,7 +218,7 @@ class UpdaterCv {
                         'PicoCSS',
                     ],
                     'url_repo' => 'https://github.com/zak39/share-promo-code',
-                    'url_demo' => 'https://share-promo-code.zakode.dev',
+                    'url_demo' => 'https://share-promo-code.demo.zakode.dev',
                 ],
             ]
         ;
