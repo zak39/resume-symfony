@@ -144,6 +144,21 @@ class UpdaterCv {
         $cv['side_project'] =
             [
                 [
+                    'name' => 'My Gift',
+                    'img' => 'images/side-projects/my-gift.webp',
+                    'summary' => 'listes de cadeaux à partager, avec réservation ou cagnotte pour ne jamais offrir en double.',
+                    'skill' => [
+                        'symfony',
+                        'tailwind',
+                        'vue.js',
+                        'daisyui',
+                        'docker',
+                        'castor',
+                    ],
+                    'url_repo' => 'https://github.com/zak39/my-gift',
+                    'url_demo' => 'https://my-gift.zakode.dev',
+                ],
+                [
                     'name' => 'biblios',
                     'img' => 'images/side-projects/biblios.webp',
                     'summary' => 'gestion des livres avec une interface d\'administration.',
