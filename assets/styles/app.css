@@ -18,7 +18,51 @@
     --color-accent-content: var(--color-accent-content);
     --color-neutral: var(--color-neutral);
     --color-neutral-content: var(--color-neutral-content);
+    --color-info: var(--color-info);
+    --color-info-content: var(--color-info-content);
+    --color-success: var(--color-success);
+    --color-success-content: var(--color-success-content);
+    --color-warning: var(--color-warning);
+    --color-warning-content: var(--color-warning-content);
+    --color-error: var(--color-error);
+    --color-error-content: var(--color-error-content);
     --radius-box: var(--radius-box);
     --radius-field: var(--radius-field);
     --radius-selector: var(--radius-selector);
+}
+
+/*
+ * Tailwind can't apply a variant (max-md:) to a class that only exists in daisyui.css,
+ * so the mobile version of daisyUI's .timeline-compact is declared here.
+ */
+@media (width < 48rem) {
+    .timeline-compact-mobile {
+        --timeline-row-start: 0;
+
+        & .timeline-start {
+            grid-area: 3 / 1 / 4 / 4;
+            place-self: flex-start center;
+        }
+
+        & li:has(.timeline-start) .timeline-end {
+            grid-row-start: auto;
+            grid-column-start: none;
+        }
+
+        &.timeline-vertical {
+            & > li {
+                --timeline-col-start: 0;
+            }
+
+            & .timeline-start {
+                grid-area: 1 / 3 / 4 / 4;
+                place-self: center flex-start;
+            }
+
+            & li:has(.timeline-start) .timeline-end {
+                grid-row-start: none;
+                grid-column-start: auto;
+            }
+        }
+    }
 }
