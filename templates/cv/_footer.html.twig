@@ -11,7 +11,7 @@
             <div class="grid grid-flow-col gap-4">
                 {% for social in cv.social_network %}
                     <a href="{{ social.url }}" aria-label="{{ social.alt }}">
-                        <img class="size-6" src="{{ asset(social.img) }}" alt="{{ social.name }}">
+                        <twig:ux:icon :name="social.icon" class="size-6 text-base-content" />
                     </a>
                 {% endfor %}
             </div>
