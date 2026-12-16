@@ -25,3 +25,6 @@
 ###< symfony/asset-mapper ###
 
 *.diff
+###> castor ###
+/.castor.stub.php
+###< castor ###

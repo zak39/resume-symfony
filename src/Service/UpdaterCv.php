@@ -11,31 +11,31 @@ class UpdaterCv {
                     'name' => 'github',
                     'url' => 'https://github.com/zak39',
                     'alt' => 'lien vers mon github',
-                    'img' => 'images/social-network/github.svg'
+                    'icon' => 'simple-icons:github'
                 ],
                 [
                     'name' => 'gitlab',
                     'url' => 'https://gitlab.com/zak39/',
                     'alt' => 'lien vers mon gitlab',
-                    'img' => 'images/social-network/gitlab.svg'
+                    'icon' => 'logos:gitlab-icon'
                 ],
                 [
                     'name' => 'linkedin',
                     'url' => 'https://www.linkedin.com/in/baptiste-fotia',
                     'alt' => 'lien vers mon linkedin',
-                    'img' => 'images/social-network/linkedin.svg'
+                    'icon' => 'logos:linkedin-icon'
                 ],
                 [
                     'name' => 'twitter',
                     'url' => 'https://twitter.com/Z4kira',
                     'alt' => 'lien vers mon twitter',
-                    'img' => 'images/social-network/x.svg',
+                    'icon' => 'simple-icons:x',
                 ],
                 [
                     'name' => 'mail',
                     'url' => 'mailto:fotia.baptiste@hotmail.com',
                     'alt' => 'contactez moi',
-                    'img' => 'images/social-network/mail.svg',
+                    'icon' => 'lucide:mail',
                 ]
             ]
         ;

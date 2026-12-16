@@ -58,8 +58,10 @@
         </g>
       </svg>
     </label>
-    <a class="mr-8 rounded-full" href="https://github.com/zak39" aria-label="lien vers mon github">
-        <img class="size-8" src="{{ asset('images/social-network/github.svg') }}" alt="logo de GitHub">
-    </a>
+    {% for social in cv.social_network|filter(social => social.name == 'github') %}
+      <a class="mr-8 rounded-full" href="{{ social.url }}" aria-label="{{ social.alt }}">
+          <twig:ux:icon :name="social.icon" class="size-8 text-base-content" />
+      </a>
+    {% endfor %}
   </div>
 </div>
